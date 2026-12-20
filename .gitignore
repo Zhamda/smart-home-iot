@@ -22,3 +22,18 @@ playwright-report/
 *.log
 mosquitto/mosquitto.local.conf
 __pycache__/
+
+# Donnees locales
+data/
+backups/
+tmp/
+output/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Cles privees supplementaires
+*.key
+*.p12
+*.pfx
