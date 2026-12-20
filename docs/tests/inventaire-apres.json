@@ -1,0 +1,44 @@
+{
+  "nombre": 29,
+  "sources": [
+    "telecommande.js",
+    "backend\\api.js",
+    "backend\\auth.js",
+    "backend\\database.js",
+    "backend\\maison.js",
+    "backend\\server.js",
+    "backend\\websocket.js",
+    "config\\mqtt.js",
+    "devices\\chauffage.js",
+    "devices\\device.js",
+    "devices\\fenetre.js",
+    "devices\\lampes.js",
+    "devices\\presence.js",
+    "devices\\temperature.js",
+    "frontend\\eslint.config.js",
+    "frontend\\vite.config.js",
+    "gateway\\gateway.js",
+    "scripts\\backup.js",
+    "scripts\\package.py",
+    "scripts\\setup.js",
+    "scripts\\start-local.js",
+    "shared\\protocol.js",
+    "tests\\browser.js",
+    "tests\\core.test.js",
+    "tests\\e2e.test.js",
+    "frontend\\src\\api.js",
+    "frontend\\src\\App.jsx",
+    "frontend\\src\\HistoriqueMaison.jsx",
+    "frontend\\src\\main.jsx"
+  ],
+  "retires": [
+    "scripts\\capture-evidence.js",
+    "scripts\\collect-evidence.js",
+    "scripts\\report.py",
+    "scripts\\schema.js",
+    "tests\\documentation.js"
+  ],
+  "ajoutes": [
+    "scripts\\package.py"
+  ]
+}

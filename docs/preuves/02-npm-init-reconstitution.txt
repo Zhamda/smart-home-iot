@@ -1,0 +1,23 @@
+Journal d'exécution réel - 2026-12-20T19:52:23.273Z
+Dossier : C:\Users\hamda\smart-home\tmp\reconstitution-1797796343272
+Commande : C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js init -y
+
+Wrote to C:\Users\hamda\smart-home\tmp\reconstitution-1797796343272\package.json:
+
+{
+  "name": "reconstitution-1797796343272",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
+
+
+
+Code de sortie : 0

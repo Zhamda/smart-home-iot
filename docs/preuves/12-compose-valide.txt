@@ -1,0 +1,6 @@
+Journal d'exécution réel - 2026-12-20T19:53:33.290Z
+Dossier : C:\Users\hamda\smart-home
+Commande : docker compose config --quiet
+
+
+Code de sortie : 0

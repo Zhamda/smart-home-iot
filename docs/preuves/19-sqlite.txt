@@ -1,0 +1,34 @@
+Observations réelles : 2026-12-20T19:53:01.225Z
+Commande : node tests/documentation.js
+
+Tables SQLite réelles : commands, devices, events, measurements, settings, shadows, sqlite_sequence
+devices : 5 lignes
+measurements : 743 lignes
+commands : 229 lignes
+events : 45 lignes
+shadows : 5 lignes
+Dernières commandes :
+[
+  {
+    "device_id": "chauffage-01",
+    "command": "OFF",
+    "status": "confirmed",
+    "source": "interface",
+    "timestamp": "2026-12-20T19:53:13.970Z"
+  },
+  {
+    "device_id": "chauffage-01",
+    "command": "ON",
+    "status": "confirmed",
+    "source": "interface",
+    "timestamp": "2026-12-20T19:53:13.774Z"
+  },
+  {
+    "device_id": "lampe-01",
+    "command": "OFF",
+    "status": "confirmed",
+    "source": "interface",
+    "timestamp": "2026-12-20T19:53:13.557Z"
+  }
+]
+PRAGMA quick_check -> ok

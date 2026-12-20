@@ -1,0 +1,16 @@
+**/node_modules
+frontend/dist
+.git
+.env*
+.secrets
+certs
+data
+backups
+**/*.db*
+output
+tmp
+test-results
+playwright-report
+docs
+tests
+**/__pycache__

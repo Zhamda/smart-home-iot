@@ -1,0 +1,12 @@
+flowchart TB
+  E[État JSON validé et enregistré] --> P{Présence vraie et mode présence ?}
+  P -->|Oui| L[Demander lampe ON]
+  E --> T{Température connue ?}
+  T -->|Sous 18 °C| H[Demander chauffage ON]
+  T -->|18 à moins de 22 °C| M[Maintenir la consigne]
+  T -->|Dès 22 °C| C[Demander chauffage OFF]
+  E --> F{Fenêtre ouverte et mode absence ?}
+  F -->|Nouvelle transition| A[Enregistrer une alerte]
+  L --> S[Commande JSON, desired persistant, confirmation de l'objet]
+  H --> S
+  C --> S

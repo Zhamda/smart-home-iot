@@ -1,0 +1,7 @@
+Observations réelles : 2026-12-20T19:53:01.225Z
+Commande : node tests/documentation.js
+
+Lampe ON confirmé : true
+Lampe OFF confirmé : false
+Chauffage ON confirmé : true
+Chauffage OFF confirmé : false

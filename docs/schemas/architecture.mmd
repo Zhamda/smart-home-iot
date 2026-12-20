@@ -1,0 +1,12 @@
+flowchart TB
+  UI[React : états rapportés, commandes, historique]
+  API[Express : session, automatisations, Device Shadow]
+  DB[(SQLite : états, mesures, commandes, événements)]
+  MQTT[Mosquitto :8883 : TLS mutuel et ACL]
+  GW[Gateway : validation et traduction home/cloud]
+  DEV[Cinq simulateurs IoT : certificats individuels]
+  UI <-->|HTTP REST et WebSocket /ws authentifiés| API
+  API <-->|SQL local| DB
+  API <-->|MQTT TLS : topics cloud| MQTT
+  GW <-->|MQTT TLS : lecture home/cloud, relais inverse| MQTT
+  DEV <-->|MQTT TLS : topics home propres à chaque objet| MQTT

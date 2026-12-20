@@ -1,0 +1,65 @@
+Journal d'exécution réel - 2026-12-20T19:52:29.263Z
+Dossier : C:\Users\hamda\smart-home
+Commande : C:\Program Files\nodejs\node.exe --test tests/e2e.test.js
+
+TAP version 13
+# Subtest: Real Docker stack: mTLS, ACL, JSON, Shadow, automation and durable storage
+    # Subtest: all seven identities are connected using MQTT TLS
+    ok 1 - all seven identities are connected using MQTT TLS
+      ---
+      duration_ms: 753.9965
+      type: 'test'
+      ...
+    # Subtest: client certificate is mandatory and lamp ACL refuses heating commands
+    ok 2 - client certificate is mandatory and lamp ACL refuses heating commands
+      ---
+      duration_ms: 82.3958
+      type: 'test'
+      ...
+    # Subtest: REST and WS refuse unauthenticated access
+    ok 3 - REST and WS refuse unauthenticated access
+      ---
+      duration_ms: 15.8757
+      type: 'test'
+      ...
+    # Subtest: all eight commands cross API, gateway, device, SQLite and Shadow
+    ok 4 - all eight commands cross API, gateway, device, SQLite and Shadow
+      ---
+      duration_ms: 2724.5406
+      type: 'test'
+      ...
+    # Subtest: presence lighting, temperature hysteresis and security alerts work
+    ok 5 - presence lighting, temperature hysteresis and security alerts work
+      ---
+      duration_ms: 1825.9394
+      type: 'test'
+      ...
+    # Subtest: offline device keeps desired state until reconnect and confirmation
+    ok 6 - offline device keeps desired state until reconnect and confirmation
+      ---
+      duration_ms: 10146.6234
+      type: 'test'
+      ...
+    # Subtest: broker, backend and devices restart without losing history, mode or desired
+    ok 7 - broker, backend and devices restart without losing history, mode or desired
+      ---
+      duration_ms: 3485.0946
+      type: 'test'
+      ...
+    1..7
+ok 1 - Real Docker stack: mTLS, ACL, JSON, Shadow, automation and durable storage
+  ---
+  duration_ms: 21107.5052
+  type: 'test'
+  ...
+1..1
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 21616.2571
+
+Code de sortie : 0

@@ -1,0 +1,9 @@
+Observations réelles : 2026-12-20T19:53:01.225Z
+Commande : node tests/documentation.js
+
+Deux publications reçues du simulateur de température :
+{"deviceId":"temperature-01","timestamp":"2026-12-20T19:53:05.351Z","values":{"temperature":20.13,"unite":"Celsius"}}
+{"deviceId":"temperature-01","timestamp":"2026-12-20T19:53:10.356Z","values":{"temperature":23.6,"unite":"Celsius"}}
+Publisher : home/temperature/telemetry
+{"deviceId":"temperature-01","timestamp":"2026-12-20T19:53:12.743Z","values":{"temperature":20.25,"unite":"Celsius"}}
+Subscriber : cloud/temperature/telemetry ; même message retrouvé après validation et transmission par la Gateway.

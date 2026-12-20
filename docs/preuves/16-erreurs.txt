@@ -1,0 +1,5 @@
+Observations réelles : 2026-12-20T19:53:01.225Z
+Commande : node tests/documentation.js
+
+POST /api/command, JSON malformé -> HTTP 400 ; /healthz reste HTTP 200.
+Message MQTT JSON invalide publié sur home/lampe/state ; commande ON suivante confirmée ; chaîne toujours disponible.

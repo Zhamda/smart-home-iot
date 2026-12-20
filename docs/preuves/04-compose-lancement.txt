@@ -1,0 +1,14 @@
+Journal d'exécution réel - 2026-12-20T19:52:26.802Z
+Dossier : C:\Users\hamda\smart-home
+Commande : docker compose up -d
+
+ Container smart-home-s5-mosquitto-1 Running 
+ Container smart-home-s5-backend-1 Running 
+ Container smart-home-s5-gateway-1 Running 
+ Container smart-home-s5-lampe-1 Running 
+ Container smart-home-s5-chauffage-1 Running 
+ Container smart-home-s5-presence-1 Running 
+ Container smart-home-s5-fenetre-1 Running 
+ Container smart-home-s5-temperature-1 Running 
+
+Code de sortie : 0

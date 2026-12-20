@@ -1,0 +1,78 @@
+Journal d'exécution réel - 2026-12-20T19:52:57.907Z
+Dossier : C:\Users\hamda\smart-home
+Commande : C:\Program Files\nodejs\node.exe tests/documentation.js
+
+POST /api/login, identifiants incorrects -> HTTP 401
+POST /api/login, identifiants valides -> HTTP 200 ; cookie non affiché.
+Commande : Get-NetTCPConnection -State Listen ; ports 1883 et 8883
+
+LocalAddress LocalPort
+------------ ---------
+::1               1883
+127.0.0.1         8883
+127.0.0.1         1883
+
+
+
+1883 appartient à une ancienne instance locale ; le broker du projet est configuré sur 8883 uniquement.
+WebSocket /ws : premier instantané reçu, mode=presence
+Après POST /api/command, nouvelle valeur reçue par WebSocket sans rechargement.
+GET /api/maison -> HTTP 200
+{
+  "mode": "absence",
+  "brokerConnected": true,
+  "lampe": false,
+  "chauffage": false,
+  "presence": false,
+  "fenetre": true,
+  "temperature": 20.13
+}
+POST /api/command, JSON malformé -> HTTP 400 ; /healthz reste HTTP 200.
+Deux publications reçues du simulateur de température :
+{"deviceId":"temperature-01","timestamp":"2026-12-20T19:53:05.351Z","values":{"temperature":20.13,"unite":"Celsius"}}
+{"deviceId":"temperature-01","timestamp":"2026-12-20T19:53:10.356Z","values":{"temperature":23.6,"unite":"Celsius"}}
+Publisher : home/temperature/telemetry
+{"deviceId":"temperature-01","timestamp":"2026-12-20T19:53:12.743Z","values":{"temperature":20.25,"unite":"Celsius"}}
+Subscriber : cloud/temperature/telemetry ; même message retrouvé après validation et transmission par la Gateway.
+Message MQTT JSON invalide publié sur home/lampe/state ; commande ON suivante confirmée ; chaîne toujours disponible.
+Lampe ON confirmé : true
+Lampe OFF confirmé : false
+Chauffage ON confirmé : true
+Chauffage OFF confirmé : false
+Tables SQLite réelles : commands, devices, events, measurements, settings, shadows, sqlite_sequence
+devices : 5 lignes
+measurements : 743 lignes
+commands : 229 lignes
+events : 45 lignes
+shadows : 5 lignes
+Dernières commandes :
+[
+  {
+    "device_id": "chauffage-01",
+    "command": "OFF",
+    "status": "confirmed",
+    "source": "interface",
+    "timestamp": "2026-12-20T19:53:13.970Z"
+  },
+  {
+    "device_id": "chauffage-01",
+    "command": "ON",
+    "status": "confirmed",
+    "source": "interface",
+    "timestamp": "2026-12-20T19:53:13.774Z"
+  },
+  {
+    "device_id": "lampe-01",
+    "command": "OFF",
+    "status": "confirmed",
+    "source": "interface",
+    "timestamp": "2026-12-20T19:53:13.557Z"
+  }
+]
+PRAGMA quick_check -> ok
+Six captures Chromium authentiques : refus d'authentification, dashboard, alerte, Shadow, commandes et événements.
+PASS : preuves documentaires réelles enregistrées.
+(node:36568) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Code de sortie : 0

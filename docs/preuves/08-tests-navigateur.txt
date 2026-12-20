@@ -1,0 +1,7 @@
+Journal d'exécution réel - 2026-12-20T19:52:50.958Z
+Dossier : C:\Users\hamda\smart-home
+Commande : C:\Program Files\nodejs\node.exe tests/browser.js
+
+PASS: browser login, live WebSocket updates, controls, alerts, history, logout and mobile layout.
+
+Code de sortie : 0

@@ -1,0 +1,78 @@
+Journal d'exécution réel - 2026-12-20T19:52:27.824Z
+Dossier : C:\Users\hamda\smart-home
+Commande : C:\Program Files\nodejs\node.exe --test tests/core.test.js
+
+TAP version 13
+# (node:46224) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: JSON commands: allowed device pairs, identity, expiry and legacy format
+ok 1 - JSON commands: allowed device pairs, identity, expiry and legacy format
+  ---
+  duration_ms: 4.194
+  type: 'test'
+  ...
+# Subtest: Telemetry validates type, physical range and identity
+ok 2 - Telemetry validates type, physical range and identity
+  ---
+  duration_ms: 0.3407
+  type: 'test'
+  ...
+# Subtest: Shadow changes only after correlated equipment confirmation
+ok 3 - Shadow changes only after correlated equipment confirmation
+  ---
+  duration_ms: 13.9487
+  type: 'test'
+  ...
+# Subtest: Offline desired state is queued, reconciled on reconnect and superseded safely
+ok 4 - Offline desired state is queued, reconciled on reconnect and superseded safely
+  ---
+  duration_ms: 2.3394
+  type: 'test'
+  ...
+# Subtest: Heating hysteresis: null ignored, below 18 ON, between thresholds stable, 22 OFF
+ok 5 - Heating hysteresis: null ignored, below 18 ON, between thresholds stable, 22 OFF
+  ---
+  duration_ms: 6.8008
+  type: 'test'
+  ...
+# Subtest: Presence automation and window alert are recorded without duplicate alerts
+ok 6 - Presence automation and window alert are recorded without duplicate alerts
+  ---
+  duration_ms: 5.6542
+  type: 'test'
+  ...
+# Subtest: SQLite migrations preserve legacy rows; shadows, mode and history survive reopen
+ok 7 - SQLite migrations preserve legacy rows; shadows, mode and history survive reopen
+  ---
+  duration_ms: 77.1062
+  type: 'test'
+  ...
+# Subtest: Telemetry is deduplicated and stale messages cannot overwrite reported state
+ok 8 - Telemetry is deduplicated and stale messages cannot overwrite reported state
+  ---
+  duration_ms: 2.0481
+  type: 'test'
+  ...
+# Subtest: REST and WebSocket require session; foreign origins, invalid JSON and logout checked
+ok 9 - REST and WebSocket require session; foreign origins, invalid JSON and logout checked
+  ---
+  duration_ms: 324.3966
+  type: 'test'
+  ...
+# Subtest: Login rate limiting blocks repeated failures
+ok 10 - Login rate limiting blocks repeated failures
+  ---
+  duration_ms: 381.1479
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1354.2774
+
+Code de sortie : 0

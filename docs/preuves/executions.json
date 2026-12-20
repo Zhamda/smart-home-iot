@@ -1,0 +1,80 @@
+[
+  {
+    "name": "00-node",
+    "start": "2026-12-20T19:52:22.887Z",
+    "end": "2026-12-20T19:52:22.928Z",
+    "exitCode": 0
+  },
+  {
+    "name": "01-npm",
+    "start": "2026-12-20T19:52:22.930Z",
+    "end": "2026-12-20T19:52:23.272Z",
+    "exitCode": 0
+  },
+  {
+    "name": "02-npm-init-reconstitution",
+    "start": "2026-12-20T19:52:23.273Z",
+    "end": "2026-12-20T19:52:26.725Z",
+    "exitCode": 0
+  },
+  {
+    "name": "03-lampe-javascript-reconstitution",
+    "start": "2026-12-20T19:52:26.725Z",
+    "end": "2026-12-20T19:52:26.802Z",
+    "exitCode": 0
+  },
+  {
+    "name": "04-compose-lancement",
+    "start": "2026-12-20T19:52:26.802Z",
+    "end": "2026-12-20T19:52:27.370Z",
+    "exitCode": 0
+  },
+  {
+    "name": "05-compose-etat",
+    "start": "2026-12-20T19:52:27.371Z",
+    "end": "2026-12-20T19:52:27.824Z",
+    "exitCode": 0
+  },
+  {
+    "name": "06-tests-metier-http-ws",
+    "start": "2026-12-20T19:52:27.824Z",
+    "end": "2026-12-20T19:52:29.263Z",
+    "exitCode": 0
+  },
+  {
+    "name": "07-chaine-iot-securisee",
+    "start": "2026-12-20T19:52:29.263Z",
+    "end": "2026-12-20T19:52:50.958Z",
+    "exitCode": 0
+  },
+  {
+    "name": "08-tests-navigateur",
+    "start": "2026-12-20T19:52:50.958Z",
+    "end": "2026-12-20T19:52:57.906Z",
+    "exitCode": 0
+  },
+  {
+    "name": "09-preuves-detaillees",
+    "start": "2026-12-20T19:52:57.907Z",
+    "end": "2026-12-20T19:53:21.626Z",
+    "exitCode": 0
+  },
+  {
+    "name": "10-eslint",
+    "start": "2026-12-20T19:53:21.626Z",
+    "end": "2026-12-20T19:53:31.437Z",
+    "exitCode": 0
+  },
+  {
+    "name": "11-build",
+    "start": "2026-12-20T19:53:31.438Z",
+    "end": "2026-12-20T19:53:33.290Z",
+    "exitCode": 0
+  },
+  {
+    "name": "12-compose-valide",
+    "start": "2026-12-20T19:53:33.290Z",
+    "end": "2026-12-20T19:53:33.609Z",
+    "exitCode": 0
+  }
+]

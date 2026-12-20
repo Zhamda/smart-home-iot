@@ -1,0 +1,90 @@
+[
+  {
+    "fichier": "api-websocket.png",
+    "sha256": "b1314a2a28a3e37f161950026abc48f9ee659522c9665a264b1939ac15092084"
+  },
+  {
+    "fichier": "auth-http.png",
+    "sha256": "e8cef9a00e45c54077e28296c4eff28fc17d6434a23c8eea8bd339ca474aa8d7"
+  },
+  {
+    "fichier": "auth-refusee.png",
+    "sha256": "30e198287008a75672681d032562a915ffa8e203ea5d58e12a7341fc8c559b59"
+  },
+  {
+    "fichier": "commandes-actionneurs.png",
+    "sha256": "33d1ef43c3fcef7bfb9a9f9ea1f5867c685476ae20e050734542184bca8afeb0"
+  },
+  {
+    "fichier": "dashboard-connecte.png",
+    "sha256": "c2629e92a0a9f6ff0cbc19eab2cfa70c4feb94ccaf51bf3c0956a537c6d55e6f"
+  },
+  {
+    "fichier": "dashboard-mobile.png",
+    "sha256": "29a3f7c25aeea0de2d171ad11769efda918e4b07f4de755c310d019f702695a3"
+  },
+  {
+    "fichier": "docker-services.png",
+    "sha256": "2e87eb54a076466f312340f62f22455a333a87e5781768f4a330a1ff4999b431"
+  },
+  {
+    "fichier": "environnement-node.png",
+    "sha256": "9b616ea7a863406de173943771c6295119a23701ef6d9068394f6df3451b0b38"
+  },
+  {
+    "fichier": "erreurs-json.png",
+    "sha256": "4c2b4d189e511278ac9ba338d7f56d688d6aa519dea8b1d81124b79cd5e0714a"
+  },
+  {
+    "fichier": "fenetre-alerte.png",
+    "sha256": "5b9fea70999d4ab238854bc2d04639232af9aa71711724471c46043af6c47d6c"
+  },
+  {
+    "fichier": "historique-alertes.png",
+    "sha256": "c8f55d6310e3a9ed9c65338e218b82178fdae0ad874fedb8f9619c402b636f36"
+  },
+  {
+    "fichier": "historique-commandes.png",
+    "sha256": "cdfc1fab2caad27fdb126aae34bd2c100ddcb1bb3a27c8bf95435cca0b8e2b69"
+  },
+  {
+    "fichier": "lampe-javascript-reconstitution.png",
+    "sha256": "d9d6c17d3b764a0297235c9a628d83b9afa295d6b0ce33ec5ad13d9fca6a82d8"
+  },
+  {
+    "fichier": "mqtt-publisher-subscriber.png",
+    "sha256": "560740d66dc04e26ff3ec5d28c2a839b16653f40b5e035ec2bb873e59ea7c2fa"
+  },
+  {
+    "fichier": "npm-init-reconstitution.png",
+    "sha256": "6af305be6df0e4e1ddc6d35928f5a4d6bbfc49bbfc33c5c8bf5a115de7bd8e80"
+  },
+  {
+    "fichier": "ports-mqtt.png",
+    "sha256": "eea41b527f85fe31f1530cd625248eae6a061b2665ff294fa6daddadb1146007"
+  },
+  {
+    "fichier": "shadow-reported.png",
+    "sha256": "57886a6a595354e993c49eaad228a61766055de5be4eb0240d331d3a0d9998c5"
+  },
+  {
+    "fichier": "sqlite-reelle.png",
+    "sha256": "f007ebfdc6473a141761669496d510e404dde4222246d33feea56e4c5b66200a"
+  },
+  {
+    "fichier": "tests-chaine-iot-bilan.png",
+    "sha256": "9abb804f6ab02df8fdd9fa4e96f506e618e28f225184404e962a5d9ad17f7f8b"
+  },
+  {
+    "fichier": "tests-chaine-iot.png",
+    "sha256": "49ced4163eb088554b39bcbeef876720515a20b4edccccd05d7108d849c75d97"
+  },
+  {
+    "fichier": "tests-metier-bilan.png",
+    "sha256": "b30eda46248a947ced4dee3019d557145c47e2aff3a8d466b930855dc801a145"
+  },
+  {
+    "fichier": "tests-metier.png",
+    "sha256": "b83399356c4c1d9ee96e0be79365e022c87677de8f4f562d0a5639cea1db4357"
+  }
+]

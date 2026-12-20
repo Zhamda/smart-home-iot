@@ -1,0 +1,196 @@
+name: smart-home-s5
+
+x-client: &client
+  build:
+    context: .
+    target: runtime
+  restart: unless-stopped
+  init: true
+  security_opt:
+    - no-new-privileges:true
+  cap_drop:
+    - ALL
+  environment: &mqtt-env
+    MQTT_URL: mqtts://mosquitto:8883
+    MQTT_CA_FILE: /run/secrets/ca.crt
+    MQTT_CERT_FILE: /run/secrets/client.crt
+    MQTT_KEY_FILE: /run/secrets/client.key
+    DEVICE_DATA_DIR: /device-data
+  depends_on:
+    mosquitto:
+      condition: service_started
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.0.22
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${MQTT_PORT:-8883}:8883"
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./mosquitto/acl.conf:/mosquitto/config/acl.conf:ro
+      - mqtt-data:/mosquitto/data
+    secrets:
+      - source: ca-cert
+        target: ca.crt
+      - source: broker-cert
+        target: broker.crt
+      - source: broker-key
+        target: broker.key
+    security_opt:
+      - no-new-privileges:true
+
+  backend:
+    <<: *client
+    build:
+      context: .
+      target: backend
+    command: ["node", "backend/server.js"]
+    ports:
+      - "127.0.0.1:${HTTP_PORT:-3000}:3000"
+    environment:
+      <<: *mqtt-env
+      HOST: 0.0.0.0
+      PORT: "3000"
+      DB_PATH: /data/smarthome.db
+      AUTH_FILE: /run/secrets/auth.json
+      COOKIE_SECURE: "${COOKIE_SECURE:-false}"
+      ALLOWED_ORIGINS: "${ALLOWED_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173}"
+    volumes:
+      - ${SMART_HOME_DATA_DIR:-./data}:/data
+    secrets:
+      - source: ca-cert
+        target: ca.crt
+      - source: backend-cert
+        target: client.crt
+      - source: backend-key
+        target: client.key
+      - source: api-auth
+        target: auth.json
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+
+  gateway:
+    <<: *client
+    command: ["node", "gateway/gateway.js"]
+    secrets:
+      - source: ca-cert
+        target: ca.crt
+      - source: gateway-cert
+        target: client.crt
+      - source: gateway-key
+        target: client.key
+
+  lampe:
+    <<: *client
+    command: ["node", "devices/lampes.js"]
+    volumes: [lampe-data:/device-data]
+    secrets:
+      - source: ca-cert
+        target: ca.crt
+      - source: lampe-cert
+        target: client.crt
+      - source: lampe-key
+        target: client.key
+
+  chauffage:
+    <<: *client
+    command: ["node", "devices/chauffage.js"]
+    volumes: [chauffage-data:/device-data]
+    secrets:
+      - source: ca-cert
+        target: ca.crt
+      - source: chauffage-cert
+        target: client.crt
+      - source: chauffage-key
+        target: client.key
+
+  presence:
+    <<: *client
+    command: ["node", "devices/presence.js"]
+    volumes: [presence-data:/device-data]
+    secrets:
+      - source: ca-cert
+        target: ca.crt
+      - source: presence-cert
+        target: client.crt
+      - source: presence-key
+        target: client.key
+
+  fenetre:
+    <<: *client
+    command: ["node", "devices/fenetre.js"]
+    volumes: [fenetre-data:/device-data]
+    secrets:
+      - source: ca-cert
+        target: ca.crt
+      - source: fenetre-cert
+        target: client.crt
+      - source: fenetre-key
+        target: client.key
+
+  temperature:
+    <<: *client
+    command: ["node", "devices/temperature.js"]
+    environment:
+      <<: *mqtt-env
+      TEMP_INTERVAL_MS: "${TEMP_INTERVAL_MS:-5000}"
+    volumes: [temperature-data:/device-data]
+    secrets:
+      - source: ca-cert
+        target: ca.crt
+      - source: temperature-cert
+        target: client.crt
+      - source: temperature-key
+        target: client.key
+
+volumes:
+  mqtt-data:
+  lampe-data:
+  chauffage-data:
+  presence-data:
+  fenetre-data:
+  temperature-data:
+
+secrets:
+  ca-cert:
+    file: ./certs/ca.crt
+  broker-cert:
+    file: ./certs/broker-tls.crt
+  broker-key:
+    file: ./certs/broker.key
+  backend-cert:
+    file: ./certs/backend.crt
+  backend-key:
+    file: ./certs/backend.key
+  gateway-cert:
+    file: ./certs/gateway.crt
+  gateway-key:
+    file: ./certs/gateway.key
+  lampe-cert:
+    file: ./certs/lampe.crt
+  lampe-key:
+    file: ./certs/lampe.key
+  chauffage-cert:
+    file: ./certs/chauffage.crt
+  chauffage-key:
+    file: ./certs/chauffage.key
+  presence-cert:
+    file: ./certs/presence.crt
+  presence-key:
+    file: ./certs/presence.key
+  fenetre-cert:
+    file: ./certs/fenetre.crt
+  fenetre-key:
+    file: ./certs/fenetre.key
+  temperature-cert:
+    file: ./certs/temperature.crt
+  temperature-key:
+    file: ./certs/temperature.key
+  api-auth:
+    file: ./.secrets/auth.json
+

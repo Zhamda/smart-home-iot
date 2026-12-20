@@ -1,0 +1,10 @@
+erDiagram
+  devices ||--o{ measurements : device_id
+  devices ||--o{ commands : device_id
+  devices ||--|| shadows : device_id
+  devices { TEXT device_id PK }
+  measurements { INTEGER id PK }
+  commands { INTEGER id PK }
+  shadows { TEXT device_id PK }
+  events { INTEGER id PK }
+  settings { TEXT name PK }

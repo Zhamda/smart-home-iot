@@ -1,0 +1,15 @@
+Observations réelles : 2026-12-20T19:53:01.225Z
+Commande : node tests/documentation.js
+
+WebSocket /ws : premier instantané reçu, mode=presence
+Après POST /api/command, nouvelle valeur reçue par WebSocket sans rechargement.
+GET /api/maison -> HTTP 200
+{
+  "mode": "absence",
+  "brokerConnected": true,
+  "lampe": false,
+  "chauffage": false,
+  "presence": false,
+  "fenetre": true,
+  "temperature": 20.13
+}

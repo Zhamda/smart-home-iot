@@ -1,0 +1,7 @@
+Journal d'exécution réel - 2026-12-20T19:52:22.930Z
+Dossier : C:\Users\hamda\smart-home
+Commande : C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js --version
+
+10.9.3
+
+Code de sortie : 0

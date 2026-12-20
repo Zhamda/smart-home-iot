@@ -1,0 +1,5 @@
+Observations réelles : 2026-12-20T19:53:01.225Z
+Commande : node tests/documentation.js
+
+POST /api/login, identifiants incorrects -> HTTP 401
+POST /api/login, identifiants valides -> HTTP 200 ; cookie non affiché.

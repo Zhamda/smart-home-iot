@@ -1,0 +1,15 @@
+Journal d'exécution réel - 2026-12-20T19:52:27.371Z
+Dossier : C:\Users\hamda\smart-home
+Commande : docker compose ps
+
+NAME                          IMAGE                       COMMAND                  SERVICE       CREATED          STATUS                    PORTS
+smart-home-s5-backend-1       smart-home-s5-backend       "docker-entrypoint.s…"   backend       30 minutes ago   Up 29 minutes (healthy)   127.0.0.1:3000->3000/tcp
+smart-home-s5-chauffage-1     smart-home-s5-chauffage     "docker-entrypoint.s…"   chauffage     30 minutes ago   Up 29 minutes             
+smart-home-s5-fenetre-1       smart-home-s5-fenetre       "docker-entrypoint.s…"   fenetre       30 minutes ago   Up 29 minutes             
+smart-home-s5-gateway-1       smart-home-s5-gateway       "docker-entrypoint.s…"   gateway       30 minutes ago   Up 29 minutes             
+smart-home-s5-lampe-1         smart-home-s5-lampe         "docker-entrypoint.s…"   lampe         30 minutes ago   Up 29 minutes             
+smart-home-s5-mosquitto-1     eclipse-mosquitto:2.0.22    "/docker-entrypoint.…"   mosquitto     40 minutes ago   Up 29 minutes             127.0.0.1:8883->8883/tcp
+smart-home-s5-presence-1      smart-home-s5-presence      "docker-entrypoint.s…"   presence      30 minutes ago   Up 29 minutes             
+smart-home-s5-temperature-1   smart-home-s5-temperature   "docker-entrypoint.s…"   temperature   30 minutes ago   Up 29 minutes             
+
+Code de sortie : 0

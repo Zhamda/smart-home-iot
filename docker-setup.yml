@@ -1,0 +1,11 @@
+services:
+  setup:
+    build:
+      context: .
+      target: setup
+    working_dir: /projet
+    environment:
+      PROJECT_DIR: /projet
+    volumes:
+      - .:/projet
+    command: ["node", "/app/scripts/setup.js"]

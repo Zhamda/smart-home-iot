@@ -1,0 +1,5 @@
+basicConstraints=CA:FALSE
+keyUsage=digitalSignature,keyEncipherment
+extendedKeyUsage=serverAuth
+subjectAltName=DNS:localhost,DNS:mosquitto,IP:127.0.0.1,IP:::1
+

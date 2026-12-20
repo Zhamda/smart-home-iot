@@ -1,0 +1,7 @@
+﻿Test réel sur extraction vierge : PASS.
+Nouvelle CA et nouveaux identifiants, sans copie des secrets personnels.
+API sur 3004, broker TLS sur 18883 ; connexion administrateur valide.
+Certificat serveur vérifié ; cinq équipements remontent leurs états.
+Commandes fenêtre OPEN puis CLOSE confirmées dans l'historique.
+Initialisation répétée sans écrasement des secrets existants.
+La pile de validation a ensuite été arrêtée, sans suppression des volumes.

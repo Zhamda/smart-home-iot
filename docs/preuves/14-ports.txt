@@ -1,0 +1,14 @@
+Observations réelles : 2026-12-20T19:53:01.225Z
+Commande : node tests/documentation.js
+
+Commande : Get-NetTCPConnection -State Listen ; ports 1883 et 8883
+
+LocalAddress LocalPort
+------------ ---------
+::1               1883
+127.0.0.1         8883
+127.0.0.1         1883
+
+
+
+1883 appartient à une ancienne instance locale ; le broker du projet est configuré sur 8883 uniquement.

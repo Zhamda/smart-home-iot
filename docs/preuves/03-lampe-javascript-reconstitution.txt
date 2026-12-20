@@ -1,0 +1,10 @@
+Journal d'exécution réel - 2026-12-20T19:52:26.725Z
+Dossier : C:\Users\hamda\smart-home
+Commande : C:\Program Files\nodejs\node.exe docs/experiences/lampe-initiale.js
+
+État initial : {"id":"lampe-01","allumee":false}
+Après ON : {"id":"lampe-01","allumee":true}
+Après OFF : {"id":"lampe-01","allumee":false}
+PASS : les deux changements d'état JavaScript sont vérifiés.
+
+Code de sortie : 0

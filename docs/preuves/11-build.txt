@@ -1,0 +1,20 @@
+Journal d'exécution réel - 2026-12-20T19:53:31.438Z
+Dossier : C:\Users\hamda\smart-home
+Commande : C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js --prefix frontend run build
+
+
+> frontend@0.0.0 build
+> vite build
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 19 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.56 kB │ gzip:  0.35 kB
+dist/assets/index-BydMzNkN.css    2.58 kB │ gzip:  1.08 kB
+dist/assets/index-_ESMP_4f.js   226.79 kB │ gzip: 71.11 kB
+
+✓ built in 313ms
+
+Code de sortie : 0
